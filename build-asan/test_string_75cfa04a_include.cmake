@@ -1,0 +1,5 @@
+if(EXISTS "/Users/dmitrykaraulov/Downloads/string/build-asan/test_string_75cfa04a_tests.cmake")
+  include("/Users/dmitrykaraulov/Downloads/string/build-asan/test_string_75cfa04a_tests.cmake")
+else()
+  add_test(test_string_NOT_BUILT test_string_NOT_BUILT)
+endif()

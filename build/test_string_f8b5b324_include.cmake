@@ -1,0 +1,5 @@
+if(EXISTS "/Users/dmitrykaraulov/Downloads/string/build/test_string_f8b5b324_tests.cmake")
+  include("/Users/dmitrykaraulov/Downloads/string/build/test_string_f8b5b324_tests.cmake")
+else()
+  add_test(test_string_NOT_BUILT test_string_NOT_BUILT)
+endif()

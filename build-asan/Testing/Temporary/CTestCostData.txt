@@ -1,0 +1,29 @@
+ExampleTest.Simple 0 0
+YourTest.Test 0 0
+String.Basic 0 0
+String.Const 0 0
+String.LongStrings 0 0
+String.Streams 0 0
+String.Assignments 0 0
+String.FindSubstr 0 0
+String.Allocations 0 0
+String.Compare 0 0
+String.ConstructorsDestructor 0 0
+String.IndexOperatorRead 0 0
+String.IndexOperatorWrite 0 0
+String.Empty 0 0
+String.CStyleToString 0 0
+String.Copy 0 0
+String.CopyNotShallow 0 0
+String.Assignment 0 0
+String.PushBack 0 0
+String.PopBack 0 0
+String.Output 0 0
+String.Input 0 0
+String.Plus 0 0
+String.PlusAssign 0 0
+String.BackFront 0 0
+String.FindRfind 0 0
+String.ShrinkToFit 0 0
+---
+ExampleTest.Simple

@@ -1,0 +1,19 @@
+Start testing: Dec 02 03:08 MSK
+----------------------------------------------------------
+1/27 Testing: ExampleTest.Simple
+1/27 Test: ExampleTest.Simple
+Command: "/Users/dmitrykaraulov/Downloads/string/build-asan/test_string" "--gtest_filter=ExampleTest.Simple" "--gtest_also_run_disabled_tests"
+Directory: /Users/dmitrykaraulov/Downloads/string/build-asan
+"ExampleTest.Simple" start time: Dec 02 03:08 MSK
+Output:
+----------------------------------------------------------
+==4751==AddressSanitizer: detect_leaks is not supported on this platform.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Failed.
+"ExampleTest.Simple" end time: Dec 02 03:08 MSK
+"ExampleTest.Simple" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 02 03:08 MSK
