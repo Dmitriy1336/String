@@ -1,10 +1,10 @@
-Start testing: Dec 02 03:06 MSK
+Start testing: Dec 02 18:11 MSK
 ----------------------------------------------------------
 1/27 Testing: ExampleTest.Simple
 1/27 Test: ExampleTest.Simple
 Command: "/Users/dmitrykaraulov/Downloads/string/build/test_string" "--gtest_filter=ExampleTest.Simple" "--gtest_also_run_disabled_tests"
 Directory: /Users/dmitrykaraulov/Downloads/string/build
-"ExampleTest.Simple" start time: Dec 02 03:06 MSK
+"ExampleTest.Simple" start time: Dec 02 18:11 MSK
 Output:
 ----------------------------------------------------------
 Running main() from /Users/dmitrykaraulov/Downloads/string/build/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -23,7 +23,7 @@ Note: Google Test filter = ExampleTest.Simple
 Test time =   0.01 sec
 ----------------------------------------------------------
 Test Passed.
-"ExampleTest.Simple" end time: Dec 02 03:06 MSK
+"ExampleTest.Simple" end time: Dec 02 18:11 MSK
 "ExampleTest.Simple" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -31,7 +31,7 @@ Test Passed.
 2/27 Test: YourTest.Test
 Command: "/Users/dmitrykaraulov/Downloads/string/build/test_string" "--gtest_filter=YourTest.Test" "--gtest_also_run_disabled_tests"
 Directory: /Users/dmitrykaraulov/Downloads/string/build
-"YourTest.Test" start time: Dec 02 03:06 MSK
+"YourTest.Test" start time: Dec 02 18:11 MSK
 Output:
 ----------------------------------------------------------
 Running main() from /Users/dmitrykaraulov/Downloads/string/build/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -50,7 +50,7 @@ Note: Google Test filter = YourTest.Test
 Test time =   0.01 sec
 ----------------------------------------------------------
 Test Passed.
-"YourTest.Test" end time: Dec 02 03:06 MSK
+"YourTest.Test" end time: Dec 02 18:11 MSK
 "YourTest.Test" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -58,7 +58,7 @@ Test Passed.
 3/27 Test: String.Basic
 Command: "/Users/dmitrykaraulov/Downloads/string/build/test_string" "--gtest_filter=String.Basic" "--gtest_also_run_disabled_tests"
 Directory: /Users/dmitrykaraulov/Downloads/string/build
-"String.Basic" start time: Dec 02 03:06 MSK
+"String.Basic" start time: Dec 02 18:11 MSK
 Output:
 ----------------------------------------------------------
 Running main() from /Users/dmitrykaraulov/Downloads/string/build/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -74,10 +74,10 @@ Note: Google Test filter = String.Basic
 [==========] 1 test from 1 test suite ran. (0 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.01 sec
+Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"String.Basic" end time: Dec 02 03:06 MSK
+"String.Basic" end time: Dec 02 18:11 MSK
 "String.Basic" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -85,7 +85,7 @@ Test Passed.
 4/27 Test: String.Const
 Command: "/Users/dmitrykaraulov/Downloads/string/build/test_string" "--gtest_filter=String.Const" "--gtest_also_run_disabled_tests"
 Directory: /Users/dmitrykaraulov/Downloads/string/build
-"String.Const" start time: Dec 02 03:06 MSK
+"String.Const" start time: Dec 02 18:11 MSK
 Output:
 ----------------------------------------------------------
 Running main() from /Users/dmitrykaraulov/Downloads/string/build/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -104,7 +104,7 @@ Note: Google Test filter = String.Const
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"String.Const" end time: Dec 02 03:06 MSK
+"String.Const" end time: Dec 02 18:11 MSK
 "String.Const" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -112,7 +112,7 @@ Test Passed.
 5/27 Test: String.LongStrings
 Command: "/Users/dmitrykaraulov/Downloads/string/build/test_string" "--gtest_filter=String.LongStrings" "--gtest_also_run_disabled_tests"
 Directory: /Users/dmitrykaraulov/Downloads/string/build
-"String.LongStrings" start time: Dec 02 03:06 MSK
+"String.LongStrings" start time: Dec 02 18:11 MSK
 Output:
 ----------------------------------------------------------
 Running main() from /Users/dmitrykaraulov/Downloads/string/build/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -121,17 +121,17 @@ Note: Google Test filter = String.LongStrings
 [----------] Global test environment set-up.
 [----------] 1 test from String
 [ RUN      ] String.LongStrings
-[       OK ] String.LongStrings (290 ms)
-[----------] 1 test from String (290 ms total)
+[       OK ] String.LongStrings (292 ms)
+[----------] 1 test from String (292 ms total)
 
 [----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (290 ms total)
+[==========] 1 test from 1 test suite ran. (292 ms total)
 [  PASSED  ] 1 test.
 <end of output>
 Test time =   0.30 sec
 ----------------------------------------------------------
 Test Passed.
-"String.LongStrings" end time: Dec 02 03:06 MSK
+"String.LongStrings" end time: Dec 02 18:11 MSK
 "String.LongStrings" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -139,7 +139,7 @@ Test Passed.
 6/27 Test: String.Streams
 Command: "/Users/dmitrykaraulov/Downloads/string/build/test_string" "--gtest_filter=String.Streams" "--gtest_also_run_disabled_tests"
 Directory: /Users/dmitrykaraulov/Downloads/string/build
-"String.Streams" start time: Dec 02 03:06 MSK
+"String.Streams" start time: Dec 02 18:11 MSK
 Output:
 ----------------------------------------------------------
 Running main() from /Users/dmitrykaraulov/Downloads/string/build/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -158,7 +158,7 @@ Note: Google Test filter = String.Streams
 Test time =   0.01 sec
 ----------------------------------------------------------
 Test Passed.
-"String.Streams" end time: Dec 02 03:06 MSK
+"String.Streams" end time: Dec 02 18:11 MSK
 "String.Streams" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -166,7 +166,7 @@ Test Passed.
 7/27 Test: String.Assignments
 Command: "/Users/dmitrykaraulov/Downloads/string/build/test_string" "--gtest_filter=String.Assignments" "--gtest_also_run_disabled_tests"
 Directory: /Users/dmitrykaraulov/Downloads/string/build
-"String.Assignments" start time: Dec 02 03:06 MSK
+"String.Assignments" start time: Dec 02 18:11 MSK
 Output:
 ----------------------------------------------------------
 Running main() from /Users/dmitrykaraulov/Downloads/string/build/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -182,10 +182,10 @@ Note: Google Test filter = String.Assignments
 [==========] 1 test from 1 test suite ran. (0 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.01 sec
+Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"String.Assignments" end time: Dec 02 03:06 MSK
+"String.Assignments" end time: Dec 02 18:11 MSK
 "String.Assignments" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -193,7 +193,7 @@ Test Passed.
 8/27 Test: String.FindSubstr
 Command: "/Users/dmitrykaraulov/Downloads/string/build/test_string" "--gtest_filter=String.FindSubstr" "--gtest_also_run_disabled_tests"
 Directory: /Users/dmitrykaraulov/Downloads/string/build
-"String.FindSubstr" start time: Dec 02 03:06 MSK
+"String.FindSubstr" start time: Dec 02 18:11 MSK
 Output:
 ----------------------------------------------------------
 Running main() from /Users/dmitrykaraulov/Downloads/string/build/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -212,7 +212,7 @@ Note: Google Test filter = String.FindSubstr
 Test time =   0.01 sec
 ----------------------------------------------------------
 Test Passed.
-"String.FindSubstr" end time: Dec 02 03:06 MSK
+"String.FindSubstr" end time: Dec 02 18:11 MSK
 "String.FindSubstr" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -220,7 +220,7 @@ Test Passed.
 9/27 Test: String.Allocations
 Command: "/Users/dmitrykaraulov/Downloads/string/build/test_string" "--gtest_filter=String.Allocations" "--gtest_also_run_disabled_tests"
 Directory: /Users/dmitrykaraulov/Downloads/string/build
-"String.Allocations" start time: Dec 02 03:06 MSK
+"String.Allocations" start time: Dec 02 18:11 MSK
 Output:
 ----------------------------------------------------------
 Running main() from /Users/dmitrykaraulov/Downloads/string/build/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -239,7 +239,7 @@ Note: Google Test filter = String.Allocations
 Test time =   0.01 sec
 ----------------------------------------------------------
 Test Passed.
-"String.Allocations" end time: Dec 02 03:06 MSK
+"String.Allocations" end time: Dec 02 18:11 MSK
 "String.Allocations" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -247,7 +247,7 @@ Test Passed.
 10/27 Test: String.Compare
 Command: "/Users/dmitrykaraulov/Downloads/string/build/test_string" "--gtest_filter=String.Compare" "--gtest_also_run_disabled_tests"
 Directory: /Users/dmitrykaraulov/Downloads/string/build
-"String.Compare" start time: Dec 02 03:06 MSK
+"String.Compare" start time: Dec 02 18:11 MSK
 Output:
 ----------------------------------------------------------
 Running main() from /Users/dmitrykaraulov/Downloads/string/build/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -266,7 +266,7 @@ Note: Google Test filter = String.Compare
 Test time =   0.03 sec
 ----------------------------------------------------------
 Test Passed.
-"String.Compare" end time: Dec 02 03:06 MSK
+"String.Compare" end time: Dec 02 18:11 MSK
 "String.Compare" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -274,7 +274,7 @@ Test Passed.
 11/27 Test: String.ConstructorsDestructor
 Command: "/Users/dmitrykaraulov/Downloads/string/build/test_string" "--gtest_filter=String.ConstructorsDestructor" "--gtest_also_run_disabled_tests"
 Directory: /Users/dmitrykaraulov/Downloads/string/build
-"String.ConstructorsDestructor" start time: Dec 02 03:06 MSK
+"String.ConstructorsDestructor" start time: Dec 02 18:11 MSK
 Output:
 ----------------------------------------------------------
 Running main() from /Users/dmitrykaraulov/Downloads/string/build/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -293,7 +293,7 @@ Note: Google Test filter = String.ConstructorsDestructor
 Test time =   0.01 sec
 ----------------------------------------------------------
 Test Passed.
-"String.ConstructorsDestructor" end time: Dec 02 03:06 MSK
+"String.ConstructorsDestructor" end time: Dec 02 18:11 MSK
 "String.ConstructorsDestructor" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -301,7 +301,7 @@ Test Passed.
 12/27 Test: String.IndexOperatorRead
 Command: "/Users/dmitrykaraulov/Downloads/string/build/test_string" "--gtest_filter=String.IndexOperatorRead" "--gtest_also_run_disabled_tests"
 Directory: /Users/dmitrykaraulov/Downloads/string/build
-"String.IndexOperatorRead" start time: Dec 02 03:06 MSK
+"String.IndexOperatorRead" start time: Dec 02 18:11 MSK
 Output:
 ----------------------------------------------------------
 Running main() from /Users/dmitrykaraulov/Downloads/string/build/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -320,7 +320,7 @@ Note: Google Test filter = String.IndexOperatorRead
 Test time =   0.01 sec
 ----------------------------------------------------------
 Test Passed.
-"String.IndexOperatorRead" end time: Dec 02 03:06 MSK
+"String.IndexOperatorRead" end time: Dec 02 18:11 MSK
 "String.IndexOperatorRead" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -328,7 +328,7 @@ Test Passed.
 13/27 Test: String.IndexOperatorWrite
 Command: "/Users/dmitrykaraulov/Downloads/string/build/test_string" "--gtest_filter=String.IndexOperatorWrite" "--gtest_also_run_disabled_tests"
 Directory: /Users/dmitrykaraulov/Downloads/string/build
-"String.IndexOperatorWrite" start time: Dec 02 03:06 MSK
+"String.IndexOperatorWrite" start time: Dec 02 18:11 MSK
 Output:
 ----------------------------------------------------------
 Running main() from /Users/dmitrykaraulov/Downloads/string/build/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -347,7 +347,7 @@ Note: Google Test filter = String.IndexOperatorWrite
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"String.IndexOperatorWrite" end time: Dec 02 03:06 MSK
+"String.IndexOperatorWrite" end time: Dec 02 18:11 MSK
 "String.IndexOperatorWrite" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -355,7 +355,7 @@ Test Passed.
 14/27 Test: String.Empty
 Command: "/Users/dmitrykaraulov/Downloads/string/build/test_string" "--gtest_filter=String.Empty" "--gtest_also_run_disabled_tests"
 Directory: /Users/dmitrykaraulov/Downloads/string/build
-"String.Empty" start time: Dec 02 03:06 MSK
+"String.Empty" start time: Dec 02 18:11 MSK
 Output:
 ----------------------------------------------------------
 Running main() from /Users/dmitrykaraulov/Downloads/string/build/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -374,7 +374,7 @@ Note: Google Test filter = String.Empty
 Test time =   0.01 sec
 ----------------------------------------------------------
 Test Passed.
-"String.Empty" end time: Dec 02 03:06 MSK
+"String.Empty" end time: Dec 02 18:11 MSK
 "String.Empty" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -382,7 +382,7 @@ Test Passed.
 15/27 Test: String.CStyleToString
 Command: "/Users/dmitrykaraulov/Downloads/string/build/test_string" "--gtest_filter=String.CStyleToString" "--gtest_also_run_disabled_tests"
 Directory: /Users/dmitrykaraulov/Downloads/string/build
-"String.CStyleToString" start time: Dec 02 03:06 MSK
+"String.CStyleToString" start time: Dec 02 18:11 MSK
 Output:
 ----------------------------------------------------------
 Running main() from /Users/dmitrykaraulov/Downloads/string/build/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -398,10 +398,10 @@ Note: Google Test filter = String.CStyleToString
 [==========] 1 test from 1 test suite ran. (0 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.01 sec
+Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"String.CStyleToString" end time: Dec 02 03:06 MSK
+"String.CStyleToString" end time: Dec 02 18:11 MSK
 "String.CStyleToString" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -409,7 +409,7 @@ Test Passed.
 16/27 Test: String.Copy
 Command: "/Users/dmitrykaraulov/Downloads/string/build/test_string" "--gtest_filter=String.Copy" "--gtest_also_run_disabled_tests"
 Directory: /Users/dmitrykaraulov/Downloads/string/build
-"String.Copy" start time: Dec 02 03:06 MSK
+"String.Copy" start time: Dec 02 18:11 MSK
 Output:
 ----------------------------------------------------------
 Running main() from /Users/dmitrykaraulov/Downloads/string/build/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -428,7 +428,7 @@ Note: Google Test filter = String.Copy
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"String.Copy" end time: Dec 02 03:06 MSK
+"String.Copy" end time: Dec 02 18:11 MSK
 "String.Copy" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -436,7 +436,7 @@ Test Passed.
 17/27 Test: String.CopyNotShallow
 Command: "/Users/dmitrykaraulov/Downloads/string/build/test_string" "--gtest_filter=String.CopyNotShallow" "--gtest_also_run_disabled_tests"
 Directory: /Users/dmitrykaraulov/Downloads/string/build
-"String.CopyNotShallow" start time: Dec 02 03:06 MSK
+"String.CopyNotShallow" start time: Dec 02 18:11 MSK
 Output:
 ----------------------------------------------------------
 Running main() from /Users/dmitrykaraulov/Downloads/string/build/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -455,7 +455,7 @@ Note: Google Test filter = String.CopyNotShallow
 Test time =   0.01 sec
 ----------------------------------------------------------
 Test Passed.
-"String.CopyNotShallow" end time: Dec 02 03:06 MSK
+"String.CopyNotShallow" end time: Dec 02 18:11 MSK
 "String.CopyNotShallow" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -463,7 +463,7 @@ Test Passed.
 18/27 Test: String.Assignment
 Command: "/Users/dmitrykaraulov/Downloads/string/build/test_string" "--gtest_filter=String.Assignment" "--gtest_also_run_disabled_tests"
 Directory: /Users/dmitrykaraulov/Downloads/string/build
-"String.Assignment" start time: Dec 02 03:06 MSK
+"String.Assignment" start time: Dec 02 18:11 MSK
 Output:
 ----------------------------------------------------------
 Running main() from /Users/dmitrykaraulov/Downloads/string/build/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -479,10 +479,10 @@ Note: Google Test filter = String.Assignment
 [==========] 1 test from 1 test suite ran. (0 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.01 sec
+Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"String.Assignment" end time: Dec 02 03:06 MSK
+"String.Assignment" end time: Dec 02 18:11 MSK
 "String.Assignment" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -490,7 +490,7 @@ Test Passed.
 19/27 Test: String.PushBack
 Command: "/Users/dmitrykaraulov/Downloads/string/build/test_string" "--gtest_filter=String.PushBack" "--gtest_also_run_disabled_tests"
 Directory: /Users/dmitrykaraulov/Downloads/string/build
-"String.PushBack" start time: Dec 02 03:06 MSK
+"String.PushBack" start time: Dec 02 18:11 MSK
 Output:
 ----------------------------------------------------------
 Running main() from /Users/dmitrykaraulov/Downloads/string/build/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -509,7 +509,7 @@ Note: Google Test filter = String.PushBack
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"String.PushBack" end time: Dec 02 03:06 MSK
+"String.PushBack" end time: Dec 02 18:11 MSK
 "String.PushBack" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -517,7 +517,7 @@ Test Passed.
 20/27 Test: String.PopBack
 Command: "/Users/dmitrykaraulov/Downloads/string/build/test_string" "--gtest_filter=String.PopBack" "--gtest_also_run_disabled_tests"
 Directory: /Users/dmitrykaraulov/Downloads/string/build
-"String.PopBack" start time: Dec 02 03:06 MSK
+"String.PopBack" start time: Dec 02 18:11 MSK
 Output:
 ----------------------------------------------------------
 Running main() from /Users/dmitrykaraulov/Downloads/string/build/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -533,10 +533,10 @@ Note: Google Test filter = String.PopBack
 [==========] 1 test from 1 test suite ran. (0 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.01 sec
+Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"String.PopBack" end time: Dec 02 03:06 MSK
+"String.PopBack" end time: Dec 02 18:11 MSK
 "String.PopBack" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -544,7 +544,7 @@ Test Passed.
 21/27 Test: String.Output
 Command: "/Users/dmitrykaraulov/Downloads/string/build/test_string" "--gtest_filter=String.Output" "--gtest_also_run_disabled_tests"
 Directory: /Users/dmitrykaraulov/Downloads/string/build
-"String.Output" start time: Dec 02 03:06 MSK
+"String.Output" start time: Dec 02 18:11 MSK
 Output:
 ----------------------------------------------------------
 Running main() from /Users/dmitrykaraulov/Downloads/string/build/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -563,7 +563,7 @@ Note: Google Test filter = String.Output
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"String.Output" end time: Dec 02 03:06 MSK
+"String.Output" end time: Dec 02 18:11 MSK
 "String.Output" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -571,7 +571,7 @@ Test Passed.
 22/27 Test: String.Input
 Command: "/Users/dmitrykaraulov/Downloads/string/build/test_string" "--gtest_filter=String.Input" "--gtest_also_run_disabled_tests"
 Directory: /Users/dmitrykaraulov/Downloads/string/build
-"String.Input" start time: Dec 02 03:06 MSK
+"String.Input" start time: Dec 02 18:11 MSK
 Output:
 ----------------------------------------------------------
 Running main() from /Users/dmitrykaraulov/Downloads/string/build/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -590,7 +590,7 @@ Note: Google Test filter = String.Input
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"String.Input" end time: Dec 02 03:06 MSK
+"String.Input" end time: Dec 02 18:11 MSK
 "String.Input" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -598,7 +598,7 @@ Test Passed.
 23/27 Test: String.Plus
 Command: "/Users/dmitrykaraulov/Downloads/string/build/test_string" "--gtest_filter=String.Plus" "--gtest_also_run_disabled_tests"
 Directory: /Users/dmitrykaraulov/Downloads/string/build
-"String.Plus" start time: Dec 02 03:06 MSK
+"String.Plus" start time: Dec 02 18:11 MSK
 Output:
 ----------------------------------------------------------
 Running main() from /Users/dmitrykaraulov/Downloads/string/build/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -614,10 +614,10 @@ Note: Google Test filter = String.Plus
 [==========] 1 test from 1 test suite ran. (0 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.01 sec
+Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"String.Plus" end time: Dec 02 03:06 MSK
+"String.Plus" end time: Dec 02 18:11 MSK
 "String.Plus" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -625,7 +625,7 @@ Test Passed.
 24/27 Test: String.PlusAssign
 Command: "/Users/dmitrykaraulov/Downloads/string/build/test_string" "--gtest_filter=String.PlusAssign" "--gtest_also_run_disabled_tests"
 Directory: /Users/dmitrykaraulov/Downloads/string/build
-"String.PlusAssign" start time: Dec 02 03:06 MSK
+"String.PlusAssign" start time: Dec 02 18:11 MSK
 Output:
 ----------------------------------------------------------
 Running main() from /Users/dmitrykaraulov/Downloads/string/build/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -641,10 +641,10 @@ Note: Google Test filter = String.PlusAssign
 [==========] 1 test from 1 test suite ran. (0 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.01 sec
+Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"String.PlusAssign" end time: Dec 02 03:06 MSK
+"String.PlusAssign" end time: Dec 02 18:11 MSK
 "String.PlusAssign" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -652,7 +652,7 @@ Test Passed.
 25/27 Test: String.BackFront
 Command: "/Users/dmitrykaraulov/Downloads/string/build/test_string" "--gtest_filter=String.BackFront" "--gtest_also_run_disabled_tests"
 Directory: /Users/dmitrykaraulov/Downloads/string/build
-"String.BackFront" start time: Dec 02 03:06 MSK
+"String.BackFront" start time: Dec 02 18:11 MSK
 Output:
 ----------------------------------------------------------
 Running main() from /Users/dmitrykaraulov/Downloads/string/build/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -668,10 +668,10 @@ Note: Google Test filter = String.BackFront
 [==========] 1 test from 1 test suite ran. (0 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.01 sec
+Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"String.BackFront" end time: Dec 02 03:06 MSK
+"String.BackFront" end time: Dec 02 18:11 MSK
 "String.BackFront" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -679,7 +679,7 @@ Test Passed.
 26/27 Test: String.FindRfind
 Command: "/Users/dmitrykaraulov/Downloads/string/build/test_string" "--gtest_filter=String.FindRfind" "--gtest_also_run_disabled_tests"
 Directory: /Users/dmitrykaraulov/Downloads/string/build
-"String.FindRfind" start time: Dec 02 03:06 MSK
+"String.FindRfind" start time: Dec 02 18:11 MSK
 Output:
 ----------------------------------------------------------
 Running main() from /Users/dmitrykaraulov/Downloads/string/build/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -695,10 +695,10 @@ Note: Google Test filter = String.FindRfind
 [==========] 1 test from 1 test suite ran. (0 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.01 sec
+Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"String.FindRfind" end time: Dec 02 03:06 MSK
+"String.FindRfind" end time: Dec 02 18:11 MSK
 "String.FindRfind" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -706,7 +706,7 @@ Test Passed.
 27/27 Test: String.ShrinkToFit
 Command: "/Users/dmitrykaraulov/Downloads/string/build/test_string" "--gtest_filter=String.ShrinkToFit" "--gtest_also_run_disabled_tests"
 Directory: /Users/dmitrykaraulov/Downloads/string/build
-"String.ShrinkToFit" start time: Dec 02 03:06 MSK
+"String.ShrinkToFit" start time: Dec 02 18:11 MSK
 Output:
 ----------------------------------------------------------
 Running main() from /Users/dmitrykaraulov/Downloads/string/build/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -725,8 +725,8 @@ Note: Google Test filter = String.ShrinkToFit
 Test time =   0.01 sec
 ----------------------------------------------------------
 Test Passed.
-"String.ShrinkToFit" end time: Dec 02 03:06 MSK
+"String.ShrinkToFit" end time: Dec 02 18:11 MSK
 "String.ShrinkToFit" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: Dec 02 03:06 MSK
+End testing: Dec 02 18:11 MSK

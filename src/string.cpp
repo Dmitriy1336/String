@@ -5,7 +5,7 @@
 
 String::String(const char* str) {
     size_ = std::strlen(str);
-    capacity_ = size_*2;
+    capacity_ = size_;
     data_ = new char[capacity_+1];
     std::memcpy(data_, str, size_+1);
 }
@@ -19,17 +19,17 @@ String::String(size_t n, char c) {
 }
 
 String::String() {
-    data_ = new char[1];
-    *data_ = '\0';
     size_ = 0;
     capacity_ = 0;
+    data_ = new char[capacity_+1];
+    *data_ = '\0';
 }
 
 String::String(const String& rhs) {
     size_ = rhs.size_;
     capacity_ = rhs.capacity_;
     data_ = new char[capacity_+1];
-    std::memcpy(data_, rhs.data_, rhs.size_+1);
+    std::memcpy(data_, rhs.Data(), size_+1);
 }
 
 String::~String() {
@@ -199,36 +199,41 @@ bool operator>=(const String& lhs, const String& rhs) {
 bool operator!=(const String& lhs, const String& rhs) {
     return !(lhs == rhs);
 }
-size_t String::Find(const String& substr) const {
-    if (substr.size_ > size_) {
-        return size_;
+size_t String::Find(const String& substr, size_t start) const {
+    if (start > Size() || substr.Size() > Size() - start) {
+        return Size();
     }
 
-    for (size_t i = 0; i <= size_ - substr.size_; ++i) {
-        if (std::memcmp(data_ + i, substr.data_, substr.size_) == 0) {
+    for (size_t i = start; i <= Size() - substr.Size(); ++i) {
+        if (std::memcmp(Data() + i, substr.Data(), substr.Size()) == 0) {
             return i;
         }
     }
 
-    return size_;
+    return Size();
 }
 
 size_t String::Rfind(const String& substr) const {
-    if (substr.size_ > size_) {
-        return size_;
+    size_t result = Size();
+    size_t pos = Find(substr);
+
+    while (pos != Size()) {
+        result = pos;
+        pos = Find(substr, pos + 1);
     }
 
-    for (size_t i = size_ - substr.size_ + 1; i > 0; --i) {
-        if (std::memcmp(data_ + i - 1, substr.data_, substr.size_) == 0) {
-            return i - 1;
-        }
-    }
-
-    return size_;
+    return substr.Empty() ? Size() : result;
 }
+
 String String::Substr(size_t start, size_t count) const {
+    if (start > Size()) {
+        return String();
+    }
+    if (count > Size() - start) {
+        count = Size() - start;
+    }
     String res(count, '\0');
-    std::memcpy(res.data_, data_ + start, count);
+    std::memcpy(res.Data(), data_ + start, count);
     return res;
 }
 

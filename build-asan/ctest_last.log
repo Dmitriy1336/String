@@ -1,7 +1,7 @@
 Test project /Users/dmitrykaraulov/Downloads/string/build-asan
       Start  1: ExampleTest.Simple
  1/27 Test  #1: ExampleTest.Simple ...............Subprocess aborted***Exception:   0.02 sec
-==4751==AddressSanitizer: detect_leaks is not supported on this platform.
+==4731==AddressSanitizer: detect_leaks is not supported on this platform.
 
 
 0% tests passed[0;0m, [0;31m1 tests failed[0;0m out of 1

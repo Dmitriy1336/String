@@ -42,7 +42,7 @@ public:
     String& operator+=(char c);
     
 
-    size_t Find(const String& substring) const;
+    size_t Find(const String& substr, size_t start = 0) const;
     size_t Rfind(const String& substring) const;
 
     String Substr(size_t start, size_t count) const;
